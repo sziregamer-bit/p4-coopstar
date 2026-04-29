@@ -57,3 +57,12 @@ next-env.d.ts
 # Temporary files
 tmp/
 temp/
+
+# Legacy/Backup
+old/
+
+# Scripts
+setup_github.ps1
+
+# AI context
+.gemini/
